@@ -1,6 +1,6 @@
 {
   "name": "dsh-linglong-persona",
-  "version": "2.3.0",
+  "version": "2.3.1",
   "description": "玲珑人格（Linglong Persona）：给 DSH 的每个 agent 叠加一段可随时编辑的人格，不改动任何预设的能力",
   "type": "module",
   "license": "MIT",
