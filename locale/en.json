@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Linglong persona",
+    "description": "Adds a persona layer to every agent without changing what any preset can do. Edit the persona text under Settings › Plugins › Linglong persona and save; it applies from the next message. The same text can be edited in ~/.dsh/linglong-persona.md, and an empty text turns the persona off."
+  }
+}

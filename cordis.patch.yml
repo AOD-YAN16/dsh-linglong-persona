@@ -1,0 +1,9 @@
+# 玲珑人格：一个 Host 插件，不是预设。
+#
+# 它在全局提示词上多注册一段人格，所以对每个 agent 生效，且不碰任何预设的
+# 插件列表 —— 创造模式、计划模式、子 agent 的能力都原样保留。
+# 人格正文不写在这里：插件从 $DSH_HOME/linglong-persona.md 读取并监听该文件，
+# 改文件即可改人格，不需要重装、不需要重启。
+- insert:
+    - id: linglong-persona
+      name: 'dsh-linglong-persona'
