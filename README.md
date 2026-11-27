@@ -13,7 +13,7 @@
 **方式 A：装打包好的 tgz**
 
 ```
-plugin_manager install_bundle <下载目录>/dsh-linglong-persona-2.2.0.tgz
+plugin_manager install_bundle <下载目录>/dsh-linglong-persona-2.3.0.tgz
 ```
 
 **方式 B：装仓库目录**
