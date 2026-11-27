@@ -21,7 +21,7 @@ $pnpm = 'C:\Users\88937\.dsh\dsh-runtimes\dsh-primary-runtime\dependencies\pnpm\
 & $node $pnpm --dir . pack --pack-destination .\dist
 ```
 
-`dist/*.tgz` 已在 `.gitignore` 里，如果你想让仓库直接带二进制 tgz（像 `dsh-linglong-voice` 那样），把 `.gitignore` 那行删掉再 `git add -f dist/`。
+`dist/*.tgz` **已经提交进仓库**（学 `dsh-linglong-voice` 的做法，方便别人直接下载装），所以打完包记得 `git add -A` 一起提交。不想让仓库带二进制的话，把 `.gitignore` 加上 `dist/` 并把已跟踪的删掉。
 
 ## 发 npm（可选）
 
